@@ -4,5 +4,5 @@ Both the web application [RegexGenerator++](http://regex.inginf.units.it) and th
 
 The loading of annotated datasets and saving of evolution results is based on JSON, as described in the next sections.
 
-- [Annotated Dataset]()
-- [Results summary]()
+- [Annotated Dataset](https://github.com/MaLeLabTs/RegexGenerator/wiki/Annotated-Dataset)
+- [Results summary](https://github.com/MaLeLabTs/RegexGenerator/wiki/Results-summary)
