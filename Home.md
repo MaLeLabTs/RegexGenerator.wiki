@@ -3,7 +3,7 @@ Welcome to the RegexGenerator wiki!
 
 Thw wiki is organized in the following sections:
 
-- Project Setup
+- [Project Setup](https://github.com/MaLeLabTs/RegexGenerator/wiki/Project-Setup)
 - ConsoleRegexTurtle (Console Application)
 - Appendix: File formats
   - Annotated Dataset
