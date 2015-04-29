@@ -1,6 +1,7 @@
 #ConsoleRegexTurtle
 ##(Console Application)
 ConsoleRegexTurtle is a Java command line application that provides an interface for the RegexGenerator GP engine; ConsoleRegexTurtle is able to load **annotated datasets** and save the **evolution results**. The corresponding files are represented in JSON according to formats described in an appendix to this document.
+Please note that the provided application works with **fully annotated datasets**. 
 
 ConsoleRegexTurtle  can be executed in two ways:
 - `java -jar ConsoleRegexTurtle.jar [parameters]`
