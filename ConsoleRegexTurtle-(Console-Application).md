@@ -13,12 +13,12 @@ Executing ConsoleRegexTurtle without parameters, or with `-h`, will visualize th
 
     Usage:
     java -jar ConsoleRegexTurtle -t 4 -p 500 -g 1000 -e 20.0 -c "interesting evolution" -x true -d dataset.json
-   -o ./outputfolder/
-
+    -o ./outputfolder/
+    
     On linux you can invoke this tool using the alternative script:
     consoleregexturtle.sh -t 4 -p 500 -g 1000 -e 20.0 -c "interesting evolution"-d dataset.json
     -o ./outputfolder/
-
+    
     Parameters:
     -t number of threads, default is 2
     -p population size, default is 500
