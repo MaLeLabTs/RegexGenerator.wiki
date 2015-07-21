@@ -34,6 +34,7 @@ Executing ConsoleRegexTurtle without parameters, or with `-h`, will visualize th
     'false'
     -c adds an optional comment string to the results file
     -h visualizes this help message
+    -f enables the flagging mode: solves a flagging problem with a separate-and-conquer strategy
 
   
 For example:
