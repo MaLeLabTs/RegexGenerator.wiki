@@ -1,5 +1,7 @@
-#ConsoleRegexTurtle
-##(Console Application)
+# ConsoleRegexTurtle
+
+## (Console Application)
+
 ConsoleRegexTurtle is a Java command line application that provides an interface for the RegexGenerator GP engine; ConsoleRegexTurtle is able to load **annotated datasets** and save the **evolution results**. The corresponding files are represented in JSON according to formats described in an appendix to this document.
 For a text extraction task, please note that the provided application works with **fully annotated datasets**, where fully annotated means that every example character belongs to an unmatch or match snippet; by default, unannotated and consecutive characters are merged into an unmatch snippet.
 For a text classification task (flagging), the provided application requires a dataset where the positive example contains only a single match that embraces all the example string; the negative example contains only a single unmatch that embraces all the example string.
